@@ -1,0 +1,89 @@
+body {
+  background-color: #eee;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  height: 1000px;
+}
+ul {
+  width: 300px;
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  background-color: #ededed;
+  padding: 10px;
+  border-radius: 12px;
+}
+ul li {
+  width: 40px;
+  margin: 2vw;
+  height: 40px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: none;
+  border-radius: 20px;
+  transition-duration: 330ms;
+  transition-property: all;
+  transition-timing-function: ease;
+  box-sizing: border-box;
+}
+ul li:first-child {
+  background-color: red;
+  opacity: 0.2;
+}
+ul li:nth-child(2) {
+  background-color: blue;
+  opacity: 0.2;
+}
+ul li:nth-child(3) {
+  background-color: green;
+  opacity: 0.2;
+}
+ul li:nth-child(4) {
+  background-color: black;
+  opacity: 0.2;
+}
+ul li:hover {
+  transform: scale(1.2);
+  opacity: 0.6;
+  cursor: pointer;
+}
+ul li.active {
+  opacity: 1;
+}
+.output {
+  background-color: #e0e4e6;
+  border-radius: 12%;
+  width: 100px;
+  height: 60px;
+  transition-duration: 300ms;
+}
+.output:hover {
+  transform: translateY(10px);
+}
+
+h2 {
+  font-size: 0.7rem;
+  margin-bottom: 20px;
+  background-color: rgb(255, 253, 253);
+  padding: 20px 30px;
+  width: 210px;
+  border-radius: 12px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.6);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  border: none;
+  /* border-image: linear-gradient(to right, #444, #888) 1;
+    border-image: linear-gradient(to right, #444, #888) 1;*/
+}
+
+h2:hover {
+  transform: scale(1.05);
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.8);
+}
